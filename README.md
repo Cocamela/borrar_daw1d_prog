@@ -1,9 +1,8 @@
 # borrar_daw1d_prog
 
-
-Repositorio de Pruebas de DAW1 mañana - Programacion
-#Modulo Programacion
-#IES Arcipreste de Hita
+##Modulo Programacion
+##IES Arcipreste de Hita
+###Repositorio de Pruebas de DAW1 mañana - Programacion
 
 
 (c) Diciembre de 2026
